@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 6 Challenge - Student Registration</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student details</legend>
+
+      <div>
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" name="fullname" value="Elijah Damilare Ogunronbi" required>
+      </div>
+
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="elijah@example.com" required>
+      </div>
+
+      <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+      </div>
+
+      <div>
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob" name="dob">
+      </div>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <label for="gender-male">
+          <input type="radio" id="gender-male" name="gender" value="male" checked>
+          Male
+        </label>
+        <label for="gender-female">
+          <input type="radio" id="gender-female" name="gender" value="female">
+          Female
+        </label>
+        <label for="gender-other">
+          <input type="radio" id="gender-other" name="gender" value="other">
+          Other
+        </label>
+      </fieldset>
+    </fieldset>
+
+    <fieldset>
+      <legend>Course &amp; Preferences</legend>
+
+      <div>
+        <label for="course">Course</label>
+        <select id="course" name="course">
+          <option value="html" selected>HTML</option>
+          <option value="css">CSS</option>
+          <option value="javascript">JavaScript</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <label for="interest-solar">
+          <input type="checkbox" id="interest-solar" name="interests" value="solar-inverter-systems" checked>
+          Solar &amp; Inverter Systems
+        </label>
+        <label for="interest-ml">
+          <input type="checkbox" id="interest-ml" name="interests" value="machine-learning" checked>
+          Machine Learning
+        </label>
+        <label for="interest-web">
+          <input type="checkbox" id="interest-web" name="interests" value="web-development" checked>
+          Web Development
+        </label>
+        <label for="interest-ai-music">
+          <input type="checkbox" id="interest-ai-music" name="interests" value="ai-music">
+          AI Music Generation
+        </label>
+      </fieldset>
+
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" cols="45">Building web fundamentals alongside solar engineering at Energie-Edge and technical studies at TS Academy.</textarea>
+      </div>
+    </fieldset>
+
+    <div>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+</body>
+</html>

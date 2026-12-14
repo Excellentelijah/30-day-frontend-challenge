@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 4: Images, Audio and Video</title>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Day 4 Challenge: Images, Audio and Video</h1>
+      <p>Make a page come alive with media</p>
+    </header>
+
+    <!-- 1. Clickable Framed Image -->
+    <section class="card">
+      <h2>🖼️ Framed Image</h2>
+      <figure>
+        <a href="3images/30days challenge image.jpg" target="_blank" title="Click to view full image">
+          <img 
+            src="images/30days challenge image.jpg" 
+            alt="A lovely bridge picture taken in the evening" 
+            width="320"
+          >
+        </a>
+        <figcaption>Figure 1: A lovely bridge picture taken in the evening.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2. Local Audio Clip -->
+    <section class="card">
+      <h2>🔊 Listen to the Audio</h2>
+      <audio controls>
+        <source src="musics/30days challenge music.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+      <p class="caption">Greeting &amp; Introduction (Audio) — media/greeting.mp3</p>
+    </section>
+
+    <!-- 3. Local Video Clip -->
+    <section class="card">
+      <h2>🎬 Watch the Intro Video (Local)</h2>
+      <video controls width="400">
+        <source src="videos/30days challenge video.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+      <p class="caption">Local Video: media/intro.mp4</p>
+    </section>
+
+    <!-- 4. Embedded YouTube Video -->
+    <section class="card">
+      <h2>▶️ Embedded YouTube Video</h2>
+      <div class="iframe-wrapper">
+        <iframe 
+          src="https://www.youtube.com/embed/L8b2hjFr33k" 
+          title="YouTube video player" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
