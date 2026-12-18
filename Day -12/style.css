@@ -1,0 +1,93 @@
+/* Color palette (4 formats: hex, rgb, hsl, named) */
+:root {
+  --color-primary: #d6440a;          /* hex: main brand color */
+  --color-accent: rgb(44, 2, 232); /* rgb: accent color */
+  --color-text: #1a1a1a;             /* hex: dark text (from brief) */
+  --color-text-muted: hsl(215, 20%, 35%); /* hsl: secondary text */
+  --color-bg-light: #cdd5e0;         /* hex: light background (from brief) */
+  --color-white: rgb(42, 91, 106);              /* named: white */
+
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* Base body styling (matching brief) */
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg-light);
+}
+
+/* Group selector: headings */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+/* ID selector: main header / nav bar */
+#cv-header {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 1rem 1.5rem;
+}
+
+/* Descendant selectors */
+nav a {
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+nav a:hover {
+  color: var(--color-accent);
+}
+
+.cv-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Hero section (exact path from brief + dark overlay for contrast) */
+.hero {
+  background-color: var(--color-primary);
+  background-image:
+    linear-gradient(rgba(23, 88, 183, 0.78), rgba(23, 88, 183, 0.78)),
+    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--color-white);
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* Section cards */
+.cv-section {
+  background-color: var(--color-white);
+  padding: 2rem 1.5rem;
+  margin: 1.5rem auto;
+  max-width: 54rem;
+  border-radius: 0.5rem;
+}
+
+.section-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: left;
+  color: var(--color-accent);
+}
