@@ -1,0 +1,42 @@
+body {
+  background-color: #9d9fa2;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 24px;
+}
+
+h1, h2, h3 {
+  color: #0b2a6b;
+  margin-top: 0;
+}
+
+/* Element selectors */
+p {
+  color: #222222;
+}
+
+a {
+  color: #0b5ed7;
+}
+
+/* Class selector */
+.card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ID selector */
+#main-title {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Descendant selector */
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 12px;
+}
