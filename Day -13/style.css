@@ -1,0 +1,67 @@
+/* Step 2 & 8: Include padding and border in element widths */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+}
+
+/* Step 3 & 4: Profile card box model */
+.card {
+  width: 320px;
+  padding: 24px;
+  margin: 40px auto;
+  border: 1px solid #c5d0e3;
+  border-radius: 12px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+/* Step 5: Responsive circular avatar */
+.avatar {
+  width: 120px;
+  height: 120px;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+}
+
+.card p {
+  margin: 0 0 16px;
+  line-height: 1.5;
+}
+
+/* Step 6: Experiment with display modes on .link-item */
+.links {
+  margin-top: 12px;
+}
+
+.link-item {
+  color: #1d4ed8;
+  text-decoration: none;
+  /* Default is inline; switch below to test */
+  display: inline-block;
+  padding: 6px 10px;
+  margin: 0 4px;
+  border: 1px solid #c5d0e3;
+  border-radius: 6px;
+}
+
+/* Example presets to try one at a time:
+.links--inline .link-item { display: inline; padding: 0; border: none; }
+.links--block .link-item  { display: block; margin: 6px 0; }
+*/
+
+.hidden {
+  display: none;
+}
