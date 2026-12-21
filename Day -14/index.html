@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 14: CSS Positioning — Elijah Damilare Ogunronbi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <h1>Elijah Damilare Ogunronbi</h1>
+    <p>B.Sc. Computer Science (University of Ibadan) · CEO, Energie-Edge Technologies Ltd</p>
+  </header>
+
+  <nav class="navbar" aria-label="Primary">
+    <a href="#practice">Practice Box</a>
+    <a href="#cards">Cards &amp; Badges</a>
+    <a href="#zindex">z-index Demo</a>
+    <a href="#cv-notes">CV Integration</a>
+  </nav>
+
+  <main>
+    <section id="practice" class="section">
+      <h2>Step 1: Relative Practice Box</h2>
+      <p>The dashed slot shows normal document flow; the shifted box uses <code>position: relative</code>.</p>
+      <div class="flow-slot">
+        <div class="practice-box">
+          Energie-Edge Solar Lab — shifted with <code>top: 16px; left: 24px;</code>
+        </div>
+      </div>
+    </section>
+
+    <section id="cards" class="section">
+      <h2>Step 2: Card with Absolute Badge</h2>
+      <div class="card-grid">
+        <article class="card">
+          <span class="badge">CEO · 2026</span>
+          <h3>Energie-Edge Technologies Ltd</h3>
+          <p>Solar PV, inverter, and LiFePO4/AGM battery system engineering for homes and businesses in Nigeria.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge">B.Sc. · 2025</span>
+          <h3>University of Ibadan</h3>
+          <p>Computer Science graduate bridging full-stack web development, ML fundamentals, and hardware systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="zindex" class="section">
+      <h2>Step 3: Intentional Overlap &amp; <code>z-index</code> Fix</h2>
+      <p>Toggle or inspect the stacking classes below to see overlapping elements resolved.</p>
+      <div class="overlap-stage">
+        <div class="layer layer-back">
+          <strong>Back Layer (<code>z-index: 1</code>)</strong><br />
+          Load Profiling &amp; Cable Sizing
+        </div>
+        <div class="layer layer-front">
+          <strong>Front Layer (<code>z-index: 10</code>)</strong><br />
+          Inverter &amp; MPPT Controller Spec
+        </div>
+      </div>
+    </section>
+
+    <section id="cv-notes" class="section">
+      <h2>Step 4: CV Website Checklist</h2>
+      <p>Scroll back up to verify the sticky navbar stays pinned at <code>top: 0</code> without content bleeding through, and use the fixed button in the bottom-right corner to jump to <code>#top</code>.</p>
+    </section>
+  </main>
+
+  <a href="#top" class="back-to-top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>
