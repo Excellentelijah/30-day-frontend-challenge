@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 15: Flexbox Challenge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#" class="logo">Elijah Damilare Ogunronbi</a>
+      <ul>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Software &amp; Solar Engineering</h1>
+        <p>Building clean web systems and reliable renewable power solutions.</p>
+      </div>
+    </section>
+
+    <!-- <section id="practice" class="section">
+      <h2>Flexbox Practice</h2>
+      <div class="practice-controls">
+        <button type="button" data-justify="flex-start">justify: flex-start</button>
+        <button type="button" data-justify="center">justify: center</button>
+        <button type="button" data-justify="space-between">justify: space-between</button>
+        <button type="button" data-align="stretch">align: stretch</button>
+        <button type="button" data-align="center">align: center</button>
+        <button type="button" id="toggle-direction">direction: row / column</button>
+      </div> -->
+
+      <div id="practice-box" class="practice-container">
+        <div class="box box-1">1</div>
+        <div class="box box-2">2</div>
+        <div class="box box-3">3</div>
+        <div class="box box-4">4</div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="services">
+        <article class="service-card">
+          <h3>Web Development</h3>
+          <p>Semantic HTML5, responsive layouts, and practical full-stack applications.</p>
+        </article>
+        <article class="service-card">
+          <h3>Solar &amp; Inverter Design</h3>
+          <p>Load profiling, LiFePO4 battery sizing, and dependable backup power setups.</p>
+        </article>
+        <article class="service-card">
+          <h3>Technical Tutoring</h3>
+          <p>Hands-on guidance in CS fundamentals, front-end workflows, and engineering tools.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+ <!-- <script>
+    const box = document.getElementById("practice-box");
+    const dirBtn = document.getElementById("toggle-direction");
+
+    document.querySelectorAll("[data-justify]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        box.style.justifyContent = btn.dataset.justify;
+      });
+    });
+
+    document.querySelectorAll("[data-align]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        box.style.alignItems = btn.dataset.align;
+      });
+    });
+
+    dirBtn.addEventListener("click", () => {
+      const current = getComputedStyle(box).flexDirection;
+      box.style.flexDirection = current === "row" ? "column" : "row";
+    });
+  </script> -->
+</body>
+</html>

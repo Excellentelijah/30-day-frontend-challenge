@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: #111827;
+  background: #f9fafb;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Centered Hero */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  padding: 24px;
+  text-align: center;
+  background: #111827;
+  color: #ffffff;
+}
+
+/* Sections */
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+/* Practice Container */
+.practice-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.practice-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  min-height: 160px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px dashed #9ca3af;
+}
+
+.box {
+  min-width: 72px;
+  padding: 24px;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+}
+
+.box-1 { background: #2563eb; }
+.box-2 { background: #059669; }
+.box-3 { background: #d97706; }
+.box-4 { background: #dc2626; }
+
+/* Service Cards */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.service-card {
+  flex: 1 1 250px;
+  padding: 20px;
+  background: #cae4ed;
+  border: 1px solid #8f9497;
+  border-radius: 8px;
+}
