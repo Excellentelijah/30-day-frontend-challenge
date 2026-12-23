@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 17 — Responsive Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="#">Day 17</a>
+      <ul>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="gallery">
+      <h1>Responsive Gallery</h1>
+      <p class="lead">Mobile-first layout tested at 375px, 768px, and 1200px.</p>
+
+      <div class="gallery">
+        <article class="card">
+          <img src="https://picsum.photos/id/1015/800/500" alt="Mountain river valley" />
+          <div class="card-body">
+            <h2>Valley View</h2>
+            <p>Full-width on phones, 2 columns on tablets, 3 columns on desktop.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/id/1018/800/500" alt="Misty mountain peaks" />
+          <div class="card-body">
+            <h2>High Ridge</h2>
+            <p>Uses fluid images and relative units to avoid horizontal overflow.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/id/1025/800/500" alt="Dog wrapped in a blanket" />
+          <div class="card-body">
+            <h2>Cozy Frame</h2>
+            <p>Cards adapt cleanly as the viewport grows past 768px and 1024px.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
